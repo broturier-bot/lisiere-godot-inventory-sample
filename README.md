@@ -8,9 +8,9 @@ A small, editable inventory for a cozy Godot prototype. **Six slots, three item 
 
 ![The actual free six-slot sample running in Godot 4.6.1](sample-preview.png)
 
-**[Download the free Godot project (.zip)](https://lisiere-ui.onrender.com/lisiere-ui-sample.zip)** · [Integration guide](https://lisiere-ui.onrender.com/guide) · [Compare the free project and the $9 kit](https://lisiere-ui.onrender.com/inventory/?utm_source=github&utm_medium=readme&utm_campaign=godot_inventory)
+**[Download the free Godot project (.zip)](https://lisiere-ui.onrender.com/lisiere-ui-sample.zip)** · [Integration guide](https://lisiere-ui.alphoe.chatgpt.site/go/github/guide) · [Compare the free project and the $9 kit](https://lisiere-ui.alphoe.chatgpt.site/go/github/inventory)
 
-Looking for artwork? [Get 24 free drawings in PNG and SVG with Godot textures](https://lisiere-ui.onrender.com/collections/start/?utm_source=github&utm_medium=readme&utm_campaign=free_art). This is a separate download.
+Looking for artwork? [Get 24 free drawings in PNG and SVG with Godot textures](https://lisiere-ui.alphoe.chatgpt.site/go/github/art). This is a separate download.
 
 No payment, email signup, plugin or online service is required to run the source sample. The source project makes no network calls.
 
@@ -55,11 +55,25 @@ The graphics-only sample is separate from the three icons used by the Godot demo
 
 ## When the full starter is useful
 
-The free sample is usable on its own. If the style and source fit your project, **[Inventory Starter is US$9 once, before applicable tax](https://lisiere-ui.onrender.com/inventory/?utm_source=github&utm_medium=readme&utm_campaign=godot_inventory)**.
+The free sample is usable on its own. If the style and source fit your project, **[Inventory Starter is US$9 once, before applicable tax](https://lisiere-ui.alphoe.chatgpt.site/go/github/inventory)**.
 
 The paid pack adds a 12-slot satchel + 8-slot chest demo, one/all transfer buttons, local JSON save/load, eight demo items, three editable native themes, minimal integration and garden-delivery examples, an offline HTML/JS companion, EN/FR guides and the original full graphic collection. The garden example is included in the paid source only.
 
 This is a starting point for developers with basic GDScript knowledge. It does not include a complete game, crafting, equipment, multiplayer, custom integration or promised future updates. The garden has no world persistence or physics framework.
+
+## Art for the rest of your game
+
+Try the [24 free drawings](https://lisiere-ui.alphoe.chatgpt.site/go/github/art) in a scene first. The six optional themes cost US$7 each before tax.
+
+| What you’re building | Drawings to explore |
+| --- | --- |
+| A forest journal or recipe book | [Nature](https://lisiere-ui.alphoe.chatgpt.site/go/github/nature) · [Food & Everyday Life](https://lisiere-ui.alphoe.chatgpt.site/go/github/home) |
+| A quest log or a lab interface | [Fantasy & Adventure](https://lisiere-ui.alphoe.chatgpt.site/go/github/adventure) · [Science & Technology](https://lisiere-ui.alphoe.chatgpt.site/go/github/science) |
+| A project board or an activity sheet | [Create & Organize](https://lisiere-ui.alphoe.chatgpt.site/go/github/work) · [Play & Learn](https://lisiere-ui.alphoe.chatgpt.site/go/github/play) |
+
+[Compare all offers](https://lisiere-ui.alphoe.chatgpt.site/go/github/offers) · [1,500 drawings for US$29](https://lisiere-ui.alphoe.chatgpt.site/go/github/complete) · [Art + inventory kit for US$35](https://lisiere-ui.alphoe.chatgpt.site/go/github/studio). Prices before tax. The inventory kit alone includes its own graphics, separate from the 1,500 drawings.
+
+Campaign links count requests by day and destination. The free project ZIP is a direct download.
 
 ## License and feedback
 
@@ -71,10 +85,10 @@ If you encounter a reproducible sample problem, open an issue in this repository
 
 Échantillon gratuit : 6 emplacements, 3 types d’objets et le thème Sage. Extraire le ZIP, importer `godot/project.godot` dans Godot 4.6.1 puis lancer F5. Déplacer, fusionner ou échanger les objets par glisser-déposer. Cet échantillon ne contient ni coffre, ni sauvegarde, ni jardin. Les fichiers sont utilisables dans vos projets finis selon la licence fournie. Visuels, code et documentation créés avec l’assistance de l’IA.
 
-**[Télécharger le projet gratuit](https://lisiere-ui.onrender.com/lisiere-ui-sample.zip)** · [Voir le kit avec coffre et sauvegarde JSON à 9 $ US avant taxes](https://lisiere-ui.onrender.com/inventory/?utm_source=github&utm_medium=readme&utm_campaign=godot_inventory&lang=fr)
+**[Télécharger le projet gratuit](https://lisiere-ui.onrender.com/lisiere-ui-sample.zip)** · [Voir le kit avec coffre et sauvegarde JSON à 9 $ US avant taxes](https://lisiere-ui.alphoe.chatgpt.site/go/github/inventory/fr)
 
 **Essaie deux clics sur « Gather 3 apples » après « Reset sample ».** Tu pars de 16 pommes. Au premier clic, tu en as 19. Au second, la pile atteint sa limite de 20 et les deux pommes restantes passent dans une autre case. Si le sac est plein, `add_item` renvoie la quantité acceptée. Tu peux ainsi laisser le reste au sol.
 
-Pour illustrer ton jeu, [24 dessins gratuits en PNG et SVG avec textures Godot](https://lisiere-ui.onrender.com/collections/start/?utm_source=github&utm_medium=readme&utm_campaign=free_art&lang=fr) sont disponibles séparément.
+Pour illustrer ton jeu, [24 dessins gratuits en PNG et SVG avec textures Godot](https://lisiere-ui.alphoe.chatgpt.site/go/github/art/fr) sont disponibles séparément.
 
-[Guide EN/FR](https://lisiere-ui.onrender.com/guide) · [All icons](https://lisiere-ui.onrender.com/catalog) · [AI provenance](https://lisiere-ui.onrender.com/about-ai)
+[Comparer les neuf offres](https://lisiere-ui.alphoe.chatgpt.site/go/github/offers/fr) · [Guide EN/FR](https://lisiere-ui.onrender.com/guide) · [All icons](https://lisiere-ui.onrender.com/catalog) · [AI provenance](https://lisiere-ui.onrender.com/about-ai)
