@@ -43,7 +43,7 @@ func _ready() -> void:
 	buttons.add_child(reset)
 	status = _label(page, "", 16)
 	status.custom_minimum_size.y = 55
-	_label(page, "Created with generative AI: artwork, code and documentation.\nFree source sample for commercial finished projects under LICENSE.txt.\nThe paid starter adds a chest demo, move buttons, local save/load, three palettes and the complete art collection.", 13)
+	_label(page, "Created with the assistance of generative AI: artwork, code and documentation.\nFree source sample for commercial finished projects under LICENSE.txt.\nInventory Starter adds a chest, local saves, 48 icons and 24 UI elements. The 1,500 drawings are separate.", 13)
 	_reset()
 func _label(parent: Node, text: String, size: int) -> Label:
 	var label := Label.new()
